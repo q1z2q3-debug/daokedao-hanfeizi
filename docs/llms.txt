@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF001.md … HF053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-hanfeizi/book.html
-- 版本：v0.1.9；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.10；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -42,4 +42,4 @@
 - HF006 卷一·有度— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF006.md
 - HF007 卷一·二柄— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF007.md
 - HF008 卷一·扬权— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF008.md
-- HF009 八奸— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF009.md
+- HF009 卷一·八奸— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF009.md
