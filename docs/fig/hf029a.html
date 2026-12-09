@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · 大体 · 不吹毛求疵</title>
+<style>
+html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · 论式图　XUNZI</div>
+    <h1>大体 · 不吹毛求疵</h1>
+    <div class="sub">HF029　卷四 储说与心术　论说体（论式图）｜三寄—四不—朝露</div>
+  </div>
+<div class="meta"><div><b>体</b><span>论说（近道家）</span></div><div><b>要</b><span>不苛细</span></div><div><b>喻</b><span>朝露</span></div><div><b>底本</b><span>王先慎《韩非子集解》</span></div></div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">01</span><h2>一不以智累心</h2><span class="when">去</span></div>
+  <div class="scene">
+    <p>古之全大体者。</p>
+    <p>不以智累心，不以私累己。</p>
+    <p>望天地，观江海，因山谷。</p>
+    <div class="dlg"><span class="who">韩非</span><span class="say">「不让聪明和私心压着自己。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>累</b>事事亲裁，必累。</div>
+  <div class="src"><b>史源</b>《韩非子·大体》首段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">02</span><h2>二三寄</h2><span class="when">寄</span></div>
+  <div class="scene">
+    <p>寄治乱于法术。</p>
+    <p>托是非于赏罚，属轻重于权衡。</p>
+    <p>判断外包，不逐件拍板。</p>
+    <div class="dlg"><span class="who">韩非</span><span class="say">「治乱交给法。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>外</b>智不足恃，故外包。</div>
+  <div class="src"><b>史源</b>《大体》中段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">03</span><h2>三不吹毛</h2><span class="when">恕</span></div>
+  <div class="scene">
+    <p>不吹毛而求小疵。</p>
+    <p>不洗垢而察难知。</p>
+    <p>用细节否掉人，法便成刀。</p>
+    <div class="dlg"><span class="who">韩非</span><span class="say">「不把毛吹开找疤。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>疵</b>苛细伤法。</div>
+  <div class="src"><b>史源</b>《大体》中段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">04</span><h2>四绳内外</h2><span class="when">准</span></div>
+  <div class="scene">
+    <p>不引绳之外，不推绳之内。</p>
+    <p>不急法之外，不缓法之内。</p>
+    <p>线外要紧，线内要松。</p>
+    <div class="dlg"><span class="who">本书</span><span class="say">「与《安危》正对：一病一药。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>绳</b>两头不削，中间才是路。</div>
+  <div class="src"><b>史源</b>《大体》后段</div>
+</div>
+<div class="act has-dlg">
+  <div class="act-hd"><span class="no">05</span><h2>五法如朝露</h2><span class="when">清</span></div>
+  <div class="scene">
+    <p>守成理，因自然。</p>
+    <p>祸福生乎道法，不出乎爱恶。</p>
+    <p>至安之世，法如朝露，纯朴不散。</p>
+    <div class="dlg"><span class="who">韩非</span><span class="say">「清而不扰为上。」</span></div>
+  </div>
+  <div class="effect"><b>后果</b><b>露</b>最好的法，让人感觉不到它。</div>
+  <div class="src"><b>史源</b>《大体》末段</div>
+</div>
+<div class="tl"><div class="tl-h">大体 · 三层</div><div class="tl-track"><div class="tl-item"><em>去</em><span>不以智累心</span></div><div class="tl-item"><em>寄</em><span>三寄于法</span></div><div class="tl-item"><em>疵</em><span>不吹毛求疵</span></div><div class="tl-item"><em>绳</em><span>不引外不推内</span></div><div class="tl-item"><em>理</em><span>守成理因自然</span></div><div class="tl-item"><em>露</em><span>法如朝露</span></div></div></div>
+<div class="after"><b>余波</b><p>全大体者不以智累心不以私累己，寄治乱于法术、托是非于赏罚、属轻重于权衡；不逆天理不伤情性，不吹毛求疵不洗垢察难知；不引绳外不推绳内，不急法外不缓法内；守成理因自然，祸福生乎道法；至安之世法如朝露，纯朴不散。</p></div>
+<div class="howto"><b>读法</b><ol><li>一读去累。</li><li>二读三寄。</li><li>三读不吹毛。</li><li>四读绳内外。</li><li>五读朝露。</li></ol></div>
+  <div class="foot">本书按：本篇归于韩非，学界无大异说，然文气近道家，或有疑其杂入者，本书判为亲笔，兼采黄老；「法如朝露」或经后人润色，存之标疑；篇末或有脱文，不强补；本篇未在线比对，录文标疑。　润泽说 道可道之韩非子 · HF029</div>
+</div>
+</body>
+</html>
