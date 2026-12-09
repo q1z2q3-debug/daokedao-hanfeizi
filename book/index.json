@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之韩非子",
- "version": "0.1.49",
- "count": 45,
+ "version": "0.1.50",
+ "count": 46,
  "total": 55,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/FULL.md",
- "full_bytes": 462602,
- "section_total": 630,
+ "full_bytes": 473094,
+ "section_total": 644,
  "sections": [
   "章旨",
   "原文",
@@ -29,7 +29,7 @@
   "卷二": 10,
   "卷三": 4,
   "卷四": 12,
-  "卷五": 10
+  "卷五": 11
  },
  "chapters": [
   {
@@ -4834,7 +4834,7 @@
    "pian": "卷五",
    "pian_no": 5,
    "zhang_no": 10,
-   "title": "诡使",
+   "title": "卷五·诡使",
    "section_count": 14,
    "题目": "",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF045.md",
@@ -4849,91 +4849,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 452983,
-   "full_end": 462602,
+   "full_end": 462610,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 453002,
-     "end": 454157
+     "start": 453010,
+     "end": 454165
     },
     {
      "no": "二",
      "title": "原文（节录·标疑）",
-     "start": 454157,
-     "end": 454774
+     "start": 454165,
+     "end": 454782
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 454774,
-     "end": 456186
+     "start": 454782,
+     "end": 456194
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 456186,
-     "end": 456399
+     "start": 456194,
+     "end": 456407
     },
     {
      "no": "五",
      "title": "今译（择要）",
-     "start": 456399,
-     "end": 456930
+     "start": 456407,
+     "end": 456938
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 456930,
-     "end": 457494
+     "start": 456938,
+     "end": 457502
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 457494,
-     "end": 458763
+     "start": 457502,
+     "end": 458771
     },
     {
      "no": "八",
      "title": "韩学之辨",
-     "start": 458763,
-     "end": 460074
+     "start": 458771,
+     "end": 460082
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 460074,
-     "end": 460233
+     "start": 460082,
+     "end": 460241
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 460233,
-     "end": 460786
+     "start": 460241,
+     "end": 460794
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 460786,
-     "end": 461095
+     "start": 460794,
+     "end": 461103
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 461095,
-     "end": 462029
+     "start": 461103,
+     "end": 462037
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 462029,
-     "end": 462438
+     "start": 462037,
+     "end": 462446
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 462438,
-     "end": 462602
+     "start": 462446,
+     "end": 462610
+    }
+   ]
+  },
+  {
+   "id": "HF046",
+   "slug": "hf046",
+   "pian": "卷五",
+   "pian_no": 5,
+   "zhang_no": 11,
+   "title": "六反",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF046.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF046.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-hanfeizi/ch/hf046.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/docs/ch/hf046.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-hanfeizi/fig/hf046a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/docs/fig/hf046a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-hanfeizi/assets/fig/hf046b-liu-yu-fei-fa.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/assets/fig/hf046b-liu-yu-fei-fa.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 462610,
+   "full_end": 473094,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 462629,
+     "end": 463779
+    },
+    {
+     "no": "二",
+     "title": "原文（节录·标疑）",
+     "start": 463779,
+     "end": 464454
+    },
+    {
+     "no": "三",
+     "title": "校勘与句读",
+     "start": 464454,
+     "end": 466590
+    },
+    {
+     "no": "四",
+     "title": "字义",
+     "start": 466590,
+     "end": 466858
+    },
+    {
+     "no": "五",
+     "title": "今译（择要）",
+     "start": 466858,
+     "end": 467429
+    },
+    {
+     "no": "六",
+     "title": "篇旨与结构",
+     "start": 467429,
+     "end": 468053
+    },
+    {
+     "no": "七",
+     "title": "义理四论与反证",
+     "start": 468053,
+     "end": 469202
+    },
+    {
+     "no": "八",
+     "title": "韩学之辨",
+     "start": 469202,
+     "end": 470580
+    },
+    {
+     "no": "九",
+     "title": "名物与制度",
+     "start": 470580,
+     "end": 470756
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 470756,
+     "end": 471363
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 471363,
+     "end": 471675
+    },
+    {
+     "no": "十二",
+     "title": "真伪与晚出",
+     "start": 471675,
+     "end": 472590
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 472590,
+     "end": 472924
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 472924,
+     "end": 473094
     }
    ]
   }
