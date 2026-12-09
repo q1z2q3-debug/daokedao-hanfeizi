@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 论式图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">爱臣 · 四个必</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">爱臣太亲，必危其身。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">亲</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">危其身</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">贵</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">易主位</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">等</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">危嫡子·危社稷</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">病 · 势 · 解 · 药</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">一，人臣太贵，必易主位</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">二，千乘之君无备，必有百乘之臣在侧</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">三，不使私请，不使私情</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">四，论税赋以均贫富，重刑罚以禁奸邪</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">解</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">四门皆关</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">制度非德行</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">证</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">治势先治人</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">差即患源</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">亲近而无分限，亲近就成了把柄。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">爱臣太亲，必危其身</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">HF004 · 爱臣</text>
+</svg>
