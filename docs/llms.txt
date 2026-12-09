@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF001.md … HF053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-hanfeizi/book.html
-- 版本：v0.1.58；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.59；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -95,10 +95,11 @@
 - HF047 卷五·八说— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF047.md
 - HF048 卷五·八经— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF048.md
 
-### 卷六（5 章）
+### 卷六（6 章）
 
 - HF049 卷六·五蠹— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF049.md
 - HF050 卷六·显学— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF050.md
 - HF051 卷六·忠孝— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF051.md
 - HF052 卷六·人主— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF052.md
-- HF053 饬令— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF053.md
+- HF053 卷六·饬令— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF053.md
+- HF054 心度— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF054.md
