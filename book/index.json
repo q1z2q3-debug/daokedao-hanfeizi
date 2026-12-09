@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之韩非子",
- "version": "0.1.15",
- "count": 14,
+ "version": "0.1.16",
+ "count": 15,
  "total": 55,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/FULL.md",
- "full_bytes": 161759,
- "section_total": 196,
+ "full_bytes": 172348,
+ "section_total": 210,
  "sections": [
   "章旨",
   "原文",
@@ -26,7 +26,7 @@
  ],
  "pian": {
   "卷一": 9,
-  "卷二": 5
+  "卷二": 6
  },
  "chapters": [
   {
@@ -1452,7 +1452,7 @@
    "pian": "卷二",
    "pian_no": 2,
    "zhang_no": 5,
-   "title": "奸劫弑臣",
+   "title": "卷二·奸劫弑臣",
    "section_count": 14,
    "题目": "",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF014.md",
@@ -1467,91 +1467,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 150493,
-   "full_end": 161759,
+   "full_end": 161767,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 150518,
-     "end": 151692
+     "start": 150526,
+     "end": 151700
     },
     {
      "no": "二",
      "title": "原文（节录）",
-     "start": 151692,
-     "end": 152830
+     "start": 151700,
+     "end": 152838
     },
     {
      "no": "三",
      "title": "校勘与句读",
-     "start": 152830,
-     "end": 154399
+     "start": 152838,
+     "end": 154407
     },
     {
      "no": "四",
      "title": "字义",
-     "start": 154399,
-     "end": 154752
+     "start": 154407,
+     "end": 154760
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 154752,
-     "end": 155966
+     "start": 154760,
+     "end": 155974
     },
     {
      "no": "六",
      "title": "篇旨与结构",
-     "start": 155966,
-     "end": 156682
+     "start": 155974,
+     "end": 156690
     },
     {
      "no": "七",
      "title": "义理四论与反证",
-     "start": 156682,
-     "end": 157828
+     "start": 156690,
+     "end": 157836
     },
     {
      "no": "八",
      "title": "韩学之辨",
-     "start": 157828,
-     "end": 158982
+     "start": 157836,
+     "end": 158990
     },
     {
      "no": "九",
      "title": "名物与制度",
-     "start": 158982,
-     "end": 159273
+     "start": 158990,
+     "end": 159281
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 159273,
-     "end": 159902
+     "start": 159281,
+     "end": 159910
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 159902,
-     "end": 160237
+     "start": 159910,
+     "end": 160245
     },
     {
      "no": "十二",
      "title": "真伪与晚出",
-     "start": 160237,
-     "end": 161257
+     "start": 160245,
+     "end": 161265
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 161257,
-     "end": 161589
+     "start": 161265,
+     "end": 161597
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 161589,
-     "end": 161759
+     "start": 161597,
+     "end": 161767
+    }
+   ]
+  },
+  {
+   "id": "HF015",
+   "slug": "hf015",
+   "pian": "卷二",
+   "pian_no": 2,
+   "zhang_no": 6,
+   "title": "亡征",
+   "section_count": 14,
+   "题目": "",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF015.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF015.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-hanfeizi/ch/hf015.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/docs/ch/hf015.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-hanfeizi/fig/hf015a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/docs/fig/hf015a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-hanfeizi/assets/fig/hf015b-quan-qing-er-chen-zhong-zhe-ke-wang-ye.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/assets/fig/hf015b-quan-qing-er-chen-zhong-zhe-ke-wang-ye.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 161767,
+   "full_end": 172348,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 161786,
+     "end": 162911
+    },
+    {
+     "no": "二",
+     "title": "原文（节录·择要）",
+     "start": 162911,
+     "end": 163832
+    },
+    {
+     "no": "三",
+     "title": "校勘与句读",
+     "start": 163832,
+     "end": 165353
+    },
+    {
+     "no": "四",
+     "title": "字义",
+     "start": 165353,
+     "end": 165702
+    },
+    {
+     "no": "五",
+     "title": "今译（择要）",
+     "start": 165702,
+     "end": 166592
+    },
+    {
+     "no": "六",
+     "title": "篇旨与结构",
+     "start": 166592,
+     "end": 167287
+    },
+    {
+     "no": "七",
+     "title": "义理四论与反证",
+     "start": 167287,
+     "end": 168460
+    },
+    {
+     "no": "八",
+     "title": "韩学之辨",
+     "start": 168460,
+     "end": 169476
+    },
+    {
+     "no": "九",
+     "title": "名物与制度",
+     "start": 169476,
+     "end": 169688
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 169688,
+     "end": 170368
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 170368,
+     "end": 170688
+    },
+    {
+     "no": "十二",
+     "title": "真伪与晚出",
+     "start": 170688,
+     "end": 171864
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 171864,
+     "end": 172181
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 172181,
+     "end": 172348
     }
    ]
   }
