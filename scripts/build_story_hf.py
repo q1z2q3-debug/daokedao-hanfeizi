@@ -1,0 +1,192 @@
+# -*- coding: utf-8 -*-
+"""故事图 v2 生成器：导读四格 + 分幕（场景/对白/后果/史源）+ 一线 + 余波 + 读法。
+用法：python3 scripts/build_story_hf.py            # 生成 DATA 里全部
+      python3 scripts/build_story_hf.py hf012a     # 只生成一张
+"""
+import os, sys, html
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+CSS = """html,body{margin:0;padding:0;background:#F7F4EE;color:#3A322A;
+ font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",serif;-webkit-font-smoothing:antialiased}
+.page{max-width:880px;margin:0 auto;padding:42px 40px 52px;box-sizing:border-box}
+.head{border-bottom:1px solid #DCD5C8;padding-bottom:16px}
+.kicker{font-size:11.5px;letter-spacing:.26em;color:#9A4B2A}
+h1{font-size:27px;margin:10px 0 6px;letter-spacing:.06em;font-weight:600}
+.sub{font-size:13px;color:#7C6D5C;letter-spacing:.04em;line-height:1.7}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#E4DCCD;border:1px solid #E4DCCD;margin:20px 0 26px}
+.meta div{background:#FBF8F1;padding:11px 13px}
+.meta b{display:block;font-size:10.5px;letter-spacing:.2em;color:#9A4B2A;font-weight:500;margin-bottom:5px}
+.meta span{font-size:12.5px;color:#3A322A;line-height:1.6}
+.act{position:relative;border:1px solid #E2D9C8;background:#FBF8F1;padding:20px 22px 18px;margin:0 0 18px}
+.act:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#C9BFAC}
+.act-hd{display:flex;align-items:baseline;gap:12px;border-bottom:1px dashed #E2D9C8;padding-bottom:10px;margin-bottom:12px}
+.no{font-size:11px;letter-spacing:.16em;color:#9A4B2A;border:1px solid #D9B39C;padding:2px 7px;white-space:nowrap}
+.act-hd h2{font-size:15.5px;margin:0;letter-spacing:.04em;font-weight:600;flex:1}
+.when{font-size:11.5px;color:#8A7E6D;letter-spacing:.04em;white-space:nowrap}
+.scene p{font-size:15px;line-height:1.98;margin:0 0 9px;text-align:justify;text-justify:inter-ideograph}
+.dlg{margin:12px 0 4px;padding:0 0 0 14px;border-left:2px solid #C9BFAC}
+.dlg .who{display:block;font-size:11.5px;letter-spacing:.1em;color:#9A4B2A;margin-bottom:3px}
+.dlg .say{font-size:14.5px;line-height:1.85;color:#41382F;display:block}
+.act.has-dlg .dlg{border-left-color:#D9B39C}
+.step{margin:12px 0 4px;border:1px solid #E4DCCD;background:#F7F2E8}
+.step div{padding:9px 13px;border-bottom:1px solid #EDE6DA;font-size:13.5px;line-height:1.8;color:#4A4038}
+.step div:last-child{border-bottom:none}
+.step em{font-style:normal;color:#9A4B2A;margin-right:10px;letter-spacing:.08em}
+.effect{margin:14px 0 0;padding:9px 13px;background:#F2ECE0;font-size:13px;line-height:1.8;color:#5A4C3D}
+.effect b{color:#9A4B2A;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.src{margin:11px 0 0;font-size:12px;line-height:1.8;color:#8A7E6D}
+.src b{color:#6B6155;font-weight:600;letter-spacing:.08em;margin-right:8px}
+.tl{margin:30px 0 26px;padding:0 6px}
+.tl-h{font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:14px}
+.tl-track{position:relative;display:flex;justify-content:space-between;padding-top:14px}
+.tl-track:before{content:"";position:absolute;left:4%;right:4%;top:5px;height:1px;background:#DCD5C8}
+.tl-item{position:relative;flex:1;text-align:center;padding:0 4px}
+.tl-item:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:7px;height:7px;border-radius:50%;background:#9A4B2A}
+.tl-item em{display:block;font-style:normal;font-size:11px;color:#9A4B2A;letter-spacing:.06em;margin-bottom:4px}
+.tl-item span{font-size:12px;line-height:1.65;color:#5A4C3D}
+.after{border-top:1px solid #DCD5C8;border-bottom:1px solid #DCD5C8;padding:16px 0;margin:0 0 22px}
+.after b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:8px;font-weight:600}
+.after p{font-size:14.5px;line-height:1.95;margin:0;text-align:justify}
+.howto{background:#FBF8F1;border:1px solid #E2D9C8;padding:16px 20px}
+.howto b{display:block;font-size:11.5px;letter-spacing:.2em;color:#9A4B2A;margin-bottom:9px;font-weight:600}
+.howto ol{margin:0;padding-left:18px}
+.howto li{font-size:13.5px;line-height:1.9;color:#4A4038;margin-bottom:5px}
+.foot{margin-top:24px;font-size:11.5px;color:#8A7E6D;letter-spacing:.06em;line-height:1.8}
+@media (max-width:640px){.page{padding:26px 20px 36px}.meta{grid-template-columns:repeat(2,1fr)}h1{font-size:22px}.tl-track{flex-direction:column;gap:18px;padding-top:0}.tl-track:before{display:none}.tl-item:before{display:none}.tl-item{text-align:left}}"""
+
+DOC = """<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>图一 · 故事图 · %(title)s</title>
+<style>
+%(css)s
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="head">
+    <div class="kicker">图一 · %(kind)s　XUNZI</div>
+    <h1>%(title)s</h1>
+    <div class="sub">%(sub)s</div>
+  </div>
+%(meta)s
+%(acts)s
+%(tl)s
+<div class="after"><b>余波</b><p>%(after)s</p></div>
+<div class="howto"><b>读法</b><ol>%(howto)s</ol></div>
+  <div class="foot">%(foot)s</div>
+</div>
+</body>
+</html>
+"""
+
+
+def story(cid, title, sub, meta, acts, tl, after, howto, foot, kind="故事图", tlhead="一线 · 本年前后"):
+    m = "".join('<div><b>%s</b><span>%s</span></div>' % (k, v) for k, v in meta)
+    a_html = []
+    for i, a in enumerate(acts, 1):
+        cls = "act has-dlg" if a.get("dlg") else "act"
+        parts = ['<div class="%s">' % cls,
+                 '  <div class="act-hd"><span class="no">%02d</span><h2>%s</h2><span class="when">%s</span></div>'
+                 % (i, a["h"], a.get("when", ""))]
+        parts.append('  <div class="scene">')
+        for p in a.get("ps", []):
+            parts.append("    <p>%s</p>" % p)
+        if a.get("steps"):
+            parts.append('    <div class="step">')
+            for k, v in a["steps"]:
+                parts.append('      <div><em>%s</em>%s</div>' % (k, v))
+            parts.append('    </div>')
+        for who, say in a.get("dlg", []):
+            parts.append('    <div class="dlg"><span class="who">%s</span><span class="say">「%s」</span></div>' % (who, say))
+        parts.append("  </div>")
+        if a.get("effect"):
+            parts.append('  <div class="effect"><b>后果</b>%s</div>' % a["effect"])
+        if a.get("src"):
+            parts.append('  <div class="src"><b>史源</b>%s</div>' % a["src"])
+        parts.append("</div>")
+        a_html.append("\n".join(parts))
+
+    t = "".join('<div class="tl-item"><em>%s</em><span>%s</span></div>' % (k, v) for k, v in tl)
+    tl_html = ('<div class="tl"><div class="tl-h">%s</div><div class="tl-track">%s</div></div>' % (tlhead, t)) if tl else ""
+    h = "".join("<li>%s</li>" % x for x in howto)
+
+    doc = DOC % dict(kind=kind, title=title, css=CSS, sub=sub, meta='<div class="meta">%s</div>' % m,
+                     acts="\n".join(a_html), tl=tl_html, after=after, howto=h, foot=foot)
+    open(os.path.join(ROOT, "assets/story/%s.html" % cid), "w", encoding="utf-8").write(doc)
+    return len(doc)
+
+
+DATA = {}
+
+
+DATA["hf001a"] = dict(
+    title="初见秦 · 三亡与一信",
+    sub="HF001　卷一 主道与上书　上书体（论式图）｜上书人自称「臣」，以死自誓",
+    meta=[("体", "上书（立誓—量敌—诊病—请见）"), ("段", "五层"), ("尺", "三亡 · 赏罚信 · 霸王名"),
+          ("底本", "王先慎《韩非子集解》")],
+    acts=[
+        dict(h="一立誓：把命押上去", when="开篇",
+             ps=["臣闻：不知而言，不智；知而不言，不忠。",
+                 "为人臣不忠，当死；言而不当，亦当死。",
+                 "「愿悉言所闻，唯大王裁其罪」。",],
+             dlg=[("上书人", "言而不当，亦当死。")],
+             effect="<b>言</b>先认罚，话才可核；不认罚的建议，都是空话。",
+             src="《韩非子·初见秦》首段"),
+        dict(h="二量敌：三亡之尺", when="形势",
+             ps=["天下北结燕、南连魏，连荆固齐，收韩而成从。",
+                 "以乱攻治者亡，以邪攻正者亡，以逆攻顺者亡。",
+                 "世有三亡，而天下得之。"],
+             dlg=[("上书人", "臣窃笑之。")],
+             effect="<b>尺</b>量人先量己：三亡之尺，转手也量秦。",
+             src="《初见秦》量敌段"),
+        dict(h="三诊病：赏罚不信", when="病根",
+             ps=["白刃在前，斧锧在后，而却走不能死。",
+                 "言赏则不与，言罚则不行。",
+                 "赏罚不信，故士民不死也。"],
+             dlg=[("上书人", "赏罚不信，故士民不死。")],
+             effect="<b>信</b>不是人不怕死，是人算过账，知道拼了也白拼。",
+             src="《初见秦》诊病段"),
+        dict(h="四比照：秦民奋死而名不成", when="对照",
+             ps=["秦出号令而行赏罚，有功无功相事。",
+                 "闻战，顿足徒裼，犯白刃，蹈炉炭，断死于前者皆是也。",
+                 "然而兵甲顿，士民病，蓄积索，田畴荒，霸王之名不成。"],
+             dlg=[("上书人", "其谋臣皆不尽其忠也。")],
+             effect="<b>空</b>功与名之间有一段空，空处正是谋臣不作为之所在。",
+             src="《初见秦》比照段"),
+        dict(h="五请见：以身为押", when="收束",
+             ps=["臣昧死愿望见大王，言破天下之从。",
+                 "一举而天下之从不破……大王斩臣以徇国。",
+                 "以戒为王谋不忠者也。"],
+             dlg=[("上书人", "斩臣以徇国。")],
+             effect="<b>押</b>把身家押在结论上，才配谈「霸王之名」。",
+             src="《初见秦》末段"),
+        dict(h="反证：三亡之尺若只量人不量己", when="反证",
+             ps=["若三亡只用来骂六国，则秦可安坐；而篇中又说秦兵顿、民病、仓虚。",
+                 "若士民不死是民怯，则换民可也；而篇中谓赏不与、罚不行。",
+                 "两反证立，则尺须一副、责须落在能改处。"],
+             dlg=[("本书", "凡事先问「谁能改」，不问「谁该骂」。")],
+             effect="<b>证</b>反证既立，上书之论才立得住。",
+             src="本书按语"),
+    ],
+    tl=[("誓", "不知而言不智"), ("敌", "合纵成形"), ("病", "赏罚不信"),
+        ("比", "秦民奋死"), ("空", "名不成"), ("押", "斩臣徇国")],
+    tlhead="上书 · 五步",
+    after="上书人先自誓（不忠当死、言不当亦当死）→量敌（天下合纵，三亡具）→诊病（赏罚不信，故士民不死）→比照（秦民奋死而霸王之名不成，谋臣不尽忠）→请见（以斩徇国为押）。",
+    howto=["一读誓：先认罚再说话。",
+           "二读尺：三亡量人量己。",
+           "三读病：信不在口在账。",
+           "四读空：功与名之间的空。",
+           "五读押：结论须有担保。"],
+    foot="本书按：本篇旧有「非韩非作」之说（称「臣」、与《史记》入秦之年不合），本书判为秦人或纵横家之上书、韩非未必手著，存其文而标其疑；「阴燕阳魏」取北／南读并标异说；「断死与断生」之「断」读为决。　润泽说 道可道之韩非子 · HF001",
+    kind="论式图",
+)
+
+if __name__ == "__main__":
+    only = sys.argv[1:] or list(DATA)
+    for k in only:
+        n = story(k, **DATA[k])
+        print("%s  %d bytes" % (k, n))
