@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF001.md … HF053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-hanfeizi/book.html
-- 版本：v0.1.25；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.27；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -62,4 +62,8 @@
 - HF020 卷三·解老— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF020.md
 - HF021 卷三·喻老— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF021.md
 - HF022 卷三·说林上— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF022.md
-- HF023 说林下— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF023.md
+- HF023 卷三·说林下— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF023.md
+
+### 卷四（1 章）
+
+- HF024 观行— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF024.md
