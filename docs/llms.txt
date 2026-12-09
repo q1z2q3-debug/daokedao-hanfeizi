@@ -43,3 +43,7 @@
 - HF007 卷一·二柄— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF007.md
 - HF008 卷一·扬权— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF008.md
 - HF009 卷一·八奸— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF009.md
+
+### 卷二（1 章）
+
+- HF010 十过— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF010.md
