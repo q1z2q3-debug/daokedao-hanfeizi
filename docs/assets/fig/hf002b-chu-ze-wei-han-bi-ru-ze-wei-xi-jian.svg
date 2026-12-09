@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 论式图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">存韩 · 扞蔽与腹疾</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">出则为扞蔽，入则为席荐。</text>
+  <rect x="44" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="155" font-size="11.5" fill="#9A4B2A">位</text>
+  <text x="58" y="175" font-size="11" fill="#3A322A">屏障与垫席</text>
+  <rect x="272" y="136" width="212" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="155" font-size="11.5" fill="#9A4B2A">账</text>
+  <text x="286" y="175" font-size="11" fill="#3A322A">取地招怨</text>
+  <rect x="500" y="136" width="216" height="58" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="155" font-size="11.5" fill="#9A4B2A">锋</text>
+  <text x="514" y="175" font-size="11" fill="#3A322A">真患在赵</text>
+  <text x="258" y="170" font-size="13" fill="#C9BFAC">→</text>
+  <text x="488" y="170" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">一书 · 一驳</text>
+  <text x="44" y="238" font-size="11.5" fill="#3A322A">一，韩事秦三十余年，入贡职与郡县无异</text>
+  <text x="44" y="258" font-size="11.5" fill="#3A322A">二，取韩之地小，结天下之怨大</text>
+  <text x="44" y="278" font-size="11.5" fill="#3A322A">三，释赵之患而攘内臣之韩</text>
+  <text x="44" y="298" font-size="11.5" fill="#3A322A">四，秦之有韩，若人之有心腹之疾</text>
+  <rect x="44" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="344" font-size="11.5" fill="#9A4B2A">驳</text>
+  <text x="58" y="364" font-size="11" fill="#3A322A">心腹之疾</text>
+  <text x="58" y="384" font-size="11" fill="#8A7E6D">木之有蠹</text>
+  <rect x="396" y="324" width="320" height="74" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="344" font-size="11.5" fill="#9A4B2A">并</text>
+  <text x="410" y="364" font-size="11" fill="#3A322A">二说并真</text>
+  <text x="410" y="384" font-size="11" fill="#8A7E6D">问此时要什么</text>
+
+  <text x="44" y="418" font-size="11" fill="#8A7E6D">同一块地，屏障在外，腹疾在内。</text>
+
+  <line x1="44" y1="432" x2="716" y2="432" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="456" font-size="15.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">出则为扞蔽，入则为席荐</text>
+  <text x="380" y="478" font-size="12" fill="#7C6D5C" text-anchor="middle">HF002 · 存韩</text>
+</svg>
