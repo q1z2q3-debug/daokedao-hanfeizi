@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF001.md … HF053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-hanfeizi/book.html
-- 版本：v0.1.47；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.48；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -79,7 +79,7 @@
 - HF034 卷四·外储说右上— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF034.md
 - HF035 卷四·外储说右下— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF035.md
 
-### 卷五（8 章）
+### 卷五（9 章）
 
 - HF036 卷五·难一— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF036.md
 - HF037 卷五·难二— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF037.md
@@ -88,4 +88,5 @@
 - HF040 卷五·难势— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF040.md
 - HF041 卷五·问辩— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF041.md
 - HF042 卷五·问田— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF042.md
-- HF043 定法— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF043.md
+- HF043 卷五·定法— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF043.md
+- HF044 说疑— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF044.md
