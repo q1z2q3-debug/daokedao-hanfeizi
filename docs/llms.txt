@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF001.md … HF053.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-hanfeizi/book.html
-- 版本：v0.1.36；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.37；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -64,7 +64,7 @@
 - HF022 卷三·说林上— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF022.md
 - HF023 卷三·说林下— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF023.md
 
-### 卷四（10 章）
+### 卷四（11 章）
 
 - HF024 卷四·观行— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF024.md
 - HF025 卷四·安危— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF025.md
@@ -75,4 +75,5 @@
 - HF030 卷四·内储说上七术— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF030.md
 - HF031 卷四·内储说下六微— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF031.md
 - HF032 卷四·外储说左上— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF032.md
-- HF033 外储说左下— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF033.md
+- HF033 卷四·外储说左下— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF033.md
+- HF034 外储说右上— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-hanfeizi/main/book/ascii/HF034.md
